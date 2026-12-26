@@ -1,13 +1,13 @@
 {
-    "apkUrl": "https://github.com/CGzonee-rgb/MKVNix/releases/download/v0.5.18-beta/MKVNix-beta5.18.apk",
-    "changelog": [
-        "Atualiza\u00e7\u00e3o pelo pr\u00f3prio app, com aviso animado das novidades",
-        "Presets de multiplexa\u00e7\u00e3o: salve seu jeito de montar e aplique em um toque",
-        "Lixeira no card \u00daltimo trabalho para excluir o arquivo do armazenamento",
-        "Remux no lugar (experimental): remover faixas sem duplicar o filme"
-    ],
-    "mandatoryBelow": 0,
-    "sha256": "17ae10c6ad92cd88765a0fe55027e85df0eb6f88d0f78ad4dcf18f18d8b10dda",
-    "versionCode": 60,
-    "versionName": "0.5.18-beta"
+  "versionCode": 61,
+  "versionName": "0.5.19-beta",
+  "apkUrl": "https://github.com/CGzonee-rgb/MKVNix/releases/download/v0.5.19-beta/MKVNix-beta5.19.apk",
+  "sha256": "58116cbd021b11c3070019ae88c786a0da5efed5a77ec3f5e22b0028c6a5e0e4",
+  "mandatoryBelow": 0,
+  "changelog": [
+    "Novo seletor de arquivos compacto, com barra lateral recolhível animada",
+    "Atalhos de pastas e SD/pendrive na barra lateral, com o lugar atual destacado",
+    "Busca e resumo da seleção no cabeçalho do seletor",
+    "Selecionar todos de uma vez e botão que mostra quantos arquivos vão entrar"
+  ]
 }

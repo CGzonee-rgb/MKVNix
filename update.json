@@ -1,13 +1,13 @@
 {
-  "versionCode": 59,
-  "versionName": "0.5.17-beta",
-  "apkUrl": "https://github.com/CGzonee-rgb/MKVNix/releases/download/v0.5.17-beta/MKVNix-beta5.17.apk",
-  "sha256": "919408fadad527e99808ac079dca5a997af687dc30ac2c6ccfb8583d50958ca4",
-  "mandatoryBelow": 0,
-  "changelog": [
-    "Presets de multiplexação: salve seu jeito de montar e aplique em um toque",
-    "Lixeira no card Último trabalho para excluir o arquivo do armazenamento",
-    "Remux no lugar (experimental) para remover faixas sem duplicar o filme",
-    "Bloco na tela inicial com último trabalho, espaço livre e fila"
-  ]
+    "apkUrl": "https://github.com/CGzonee-rgb/MKVNix/releases/download/v0.5.18-beta/MKVNix-beta5.18.apk",
+    "changelog": [
+        "Atualiza\u00e7\u00e3o pelo pr\u00f3prio app, com aviso animado das novidades",
+        "Presets de multiplexa\u00e7\u00e3o: salve seu jeito de montar e aplique em um toque",
+        "Lixeira no card \u00daltimo trabalho para excluir o arquivo do armazenamento",
+        "Remux no lugar (experimental): remover faixas sem duplicar o filme"
+    ],
+    "mandatoryBelow": 0,
+    "sha256": "17ae10c6ad92cd88765a0fe55027e85df0eb6f88d0f78ad4dcf18f18d8b10dda",
+    "versionCode": 60,
+    "versionName": "0.5.18-beta"
 }
